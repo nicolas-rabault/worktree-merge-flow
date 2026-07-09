@@ -1,0 +1,11 @@
+{
+  "name": "worktree-merge-flow",
+  "owner": { "name": "Nicolas Rabault", "url": "https://github.com/nicolas-rabault" },
+  "plugins": [
+    {
+      "name": "worktree-merge-flow",
+      "source": "./",
+      "description": "Worktree-only development discipline plus a merge-agent that lands finished branches onto local main one-by-one, rebasing and verifying each. Keeps main integrate-only via a PreToolUse guard."
+    }
+  ]
+}

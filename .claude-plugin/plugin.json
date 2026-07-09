@@ -1,0 +1,8 @@
+{
+  "name": "worktree-merge-flow",
+  "version": "0.1.0",
+  "description": "Worktree-only development discipline plus a dedicated merge-agent that lands finished branches onto local main one-by-one — rebasing and verifying each. A PreToolUse guard keeps main integrate-only.",
+  "author": { "name": "Nicolas Rabault", "url": "https://github.com/nicolas-rabault" },
+  "homepage": "https://github.com/nicolas-rabault/worktree-merge-flow",
+  "keywords": ["worktree", "git", "merge", "workflow", "subagent", "integration"]
+}
